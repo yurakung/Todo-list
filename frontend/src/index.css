@@ -1,0 +1,46 @@
+body {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+  font-weight: 700;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+}
+
+.btn-gradient {
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  color: #fff;
+  border: none;
+  transition: opacity 0.2s;
+}
+
+.btn-gradient:hover {
+  opacity: 0.9;
+}
+
+.todo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.todo-block {
+  background: #fff;
+  border-radius: 15px;
+  padding: 0;
+  transition: transform 0.2s;
+}
+
+.todo-block:hover {
+  transform: translateY(-5px);
+}
+
+.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.todo-block input[type="checkbox"] {
+  cursor: pointer;
+}
